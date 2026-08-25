@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge Athletic — Premium Fitness Gym</title>
+<meta name="description" content="Forge Athletic — Premium Fitness Gym in Kathua, Jammu & Kashmir.">
+<style>
+:root{--bg:#080808;--surface:#111;--surface2:#181818;--red:#ff2b2b;--red2:#ff4545;--text:#fff;--muted:#a1a1aa;--border:rgba(255,255,255,.09);--max:1200px}
+*{box-sizing:border-box;scroll-behavior:smooth}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
+body{overflow-x:hidden} a{color:inherit;text-decoration:none} img{max-width:100%;display:block}
+h1,h2,h3{font-family:Impact,"Arial Narrow",Arial,sans-serif;text-transform:uppercase;line-height:.94;margin:0;letter-spacing:.01em}
+.container{width:min(var(--max),calc(100% - 40px));margin:auto}.section{padding:110px 0}.muted{color:var(--muted)}
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding:20px 0;transition:.25s}
+header.scrolled{background:rgba(8,8,8,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:13px 0}
+.nav{display:flex;align-items:center;justify-content:space-between}.brand{font:26px Impact,Arial Narrow,sans-serif;text-transform:uppercase}
+.brand span,.eyebrow{color:var(--red)}.links{display:flex;gap:27px;font-size:13px;text-transform:uppercase;color:var(--muted)}
+.links a:hover{color:#fff}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);padding:14px 25px;font-family:Impact,Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.04em;border:0;cursor:pointer}.btn:hover{background:var(--red2)}
+.menu{display:none;background:none;border:1px solid var(--border);color:#fff;font-size:22px;padding:7px 11px}.mobile-menu{display:none}
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.overlay{position:absolute;inset:0;background:linear-gradient(0deg,#080808 4%,rgba(8,8,8,.82) 45%,rgba(8,8,8,.4)),linear-gradient(90deg,rgba(8,8,8,.8),rgba(8,8,8,.15))}
+.hero-content{position:relative;padding:150px 0 100px}.eyebrow{text-transform:uppercase;letter-spacing:.25em;font-size:12px;font-weight:700}.hero h1{font-size:clamp(62px,8vw,105px);margin:17px 0}.hero p{max-width:520px;font-size:18px;color:var(--muted);line-height:1.6}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn.alt{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.25)}.scroll{position:absolute;bottom:24px;left:50%;font-size:25px;color:var(--muted)}
+.ribbon{overflow:hidden;background:var(--red);padding:11px 0;transform:skewY(-2deg)}.ribbon-track{width:max-content;display:flex;animation:marquee 24s linear infinite}.ribbon span{font:22px Impact,Arial Narrow,sans-serif;margin:0 24px;color:#080808}.ribbon i{font-style:normal;opacity:.45}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;padding:55px 0}.stat{border-left:2px solid var(--red);padding-left:15px}.stat .icon{color:var(--red);font-size:21px}.stat strong{display:block;font:22px Impact,Arial Narrow,sans-serif;text-transform:uppercase;margin-top:8px}.stat small{color:var(--muted);text-transform:uppercase;font-size:11px;letter-spacing:.08em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-img{overflow:hidden;border-radius:10px}.about-img img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:.7s}.about-img:hover img{transform:scale(1.05)}
+.section h2{font-size:clamp(45px,5vw,72px);margin-top:14px}.copy{max-width:600px;font-size:17px;line-height:1.7;color:var(--muted);margin:24px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}.card{background:var(--surface2);border:1px solid var(--border);border-radius:9px;overflow:hidden;transition:.25s}.card:hover{border-color:rgba(255,43,43,.65);transform:translateY(-3px)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover}.card-body{padding:23px}.card h3{font-size:23px}.card p{color:var(--muted);line-height:1.6;font-size:14px}.more{color:var(--red);font:15px Impact,Arial Narrow,sans-serif;text-transform:uppercase}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:50px}.feature{background:var(--surface);padding:31px}.feature .icon{font-size:28px;color:var(--red)}.feature h3{font-size:20px;margin-top:20px}.feature p{color:var(--muted);font-size:14px;line-height:1.6}
+.gallery{columns:3 250px;column-gap:14px;margin-top:45px}.gallery-item{break-inside:avoid;margin-bottom:14px;position:relative;border:1px solid var(--border);border-radius:9px;overflow:hidden;cursor:pointer}.gallery-item img{width:100%;transition:.6s}.gallery-item:hover img{transform:scale(1.07)}.gallery-item .label{position:absolute;left:0;right:0;bottom:0;padding:28px 15px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));opacity:0;transition:.25s}.gallery-item:hover .label{opacity:1}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}.review{background:var(--surface);border:1px solid var(--border);padding:28px;border-radius:9px}.stars{color:var(--red);letter-spacing:2px}.review p{color:var(--muted);line-height:1.7;font-size:14px}.review strong{font-family:Impact,Arial Narrow,sans-serif;text-transform:uppercase}
+.cta{position:relative;text-align:center;overflow:hidden}.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22}.cta:after{content:"";position:absolute;inset:0;background:linear-gradient(#111f,#111 90%)}.cta .container{position:relative;z-index:1}.cta h2{font-size:clamp(55px,7vw,90px)}.cta p{color:var(--muted);font-size:18px}
+.location-card{aspect-ratio:4/3;background:var(--surface);border:1px solid var(--border);border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:32px 32px}.pin{font-size:48px;color:var(--red)}
+.contact-box{display:grid;grid-template-columns:1fr 1fr;gap:15px;max-width:760px;margin:40px auto 0}.contact-card{background:var(--surface2);border:1px solid var(--border);padding:25px;border-radius:9px}.contact-card b{display:block;font:20px Impact,Arial Narrow,sans-serif;margin-top:8px}.contact-card small{color:var(--muted);text-transform:uppercase}
+footer{border-top:1px solid var(--border);padding:65px 0 40px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.5fr 1fr;gap:45px}.footer-title{font:16px Impact,Arial Narrow,sans-serif;text-transform:uppercase}.footer-links{display:flex;flex-direction:column;gap:11px;margin-top:16px;color:var(--muted);font-size:14px}.footer-copy{color:var(--muted);font-size:14px;line-height:1.6;max-width:330px}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:30px}.lightbox.open{display:flex}.lightbox img{max-width:90vw;max-height:85vh;object-fit:contain}.close,.prev,.next{position:absolute;border:1px solid var(--border);background:#111;color:#fff;width:44px;height:44px;cursor:pointer;font-size:22px}.close{top:20px;right:20px}.prev{left:20px;top:50%}.next{right:20px;top:50%}
+.mobile-bar{display:none}
+@media(max-width:900px){.links,.nav>.btn{display:none}.menu{display:block}.mobile-menu{background:rgba(8,8,8,.97);border-top:1px solid var(--border);padding:14px 20px}.mobile-menu.open{display:flex;flex-direction:column}.mobile-menu a{padding:12px 0;text-transform:uppercase;font-family:Impact,Arial Narrow,sans-serif}.grid2{grid-template-columns:1fr;gap:35px}.cards,.feature-grid,.reviews{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}.contact-box{grid-template-columns:1fr}}
+@media(max-width:600px){.container{width:min(var(--max),calc(100% - 28px))}.section{padding:78px 0}.hero h1{font-size:18vw}.hero p{font-size:16px}.cards,.feature-grid,.reviews,.stats,.footer-grid{grid-template-columns:1fr}.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(8,8,8,.95);padding:10px;gap:10px;border-top:1px solid var(--border)}.mobile-bar a{flex:1;text-align:center;padding:12px;font:15px Impact,Arial Narrow,sans-serif;text-transform:uppercase}.mobile-bar .call{background:var(--red)}.mobile-bar .dir{background:var(--surface);border:1px solid var(--border)}footer{padding-bottom:90px}.scroll{display:none}}
+</style>
+</head>
+<body>
+<header id="header"><div class="container nav">
+<a class="brand" href="#home">Forge Athletic<span>.</span></a>
+<nav class="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#why-us">Why Us</a><a href="#reviews">Reviews</a><a href="#location">Location</a><a href="#contact">Contact</a>
+</nav>
+<a class="btn" href="#contact">Join Now</a>
+<button class="menu" id="menu">☰</button>
+</div><div class="mobile-menu" id="mobileMenu">
+<a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#why-us">Why Us</a><a href="#reviews">Reviews</a><a href="#location">Location</a><a href="#contact">Contact</a>
+<a class="btn" href="#contact">Join Now</a>
+</div></header>
+
+<section id="home" class="hero">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop" alt="Gym training">
+<div class="overlay"></div><div class="container hero-content">
+<div class="eyebrow">Kathua, Jammu & Kashmir</div>
+<h1>BUILD YOUR<br>STRONGEST SELF.</h1>
+<p>Train harder. Move stronger. Become better.</p>
+<div class="actions"><a class="btn" href="#contact">Join Now</a><a class="btn alt" href="#programs">Explore Programs</a></div>
+</div><a class="scroll" href="#about">↓</a>
+</section>
+
+<section id="trust"><div class="ribbon"><div class="ribbon-track">
+<span>TRAIN HARDER <i>/</i></span><span>5.0★ RATED <i>/</i></span><span>MOVE STRONGER <i>/</i></span><span>325+ REVIEWS <i>/</i></span><span>BECOME BETTER <i>/</i></span><span>KATHUA, J&K <i>/</i></span>
+<span>TRAIN HARDER <i>/</i></span><span>5.0★ RATED <i>/</i></span><span>MOVE STRONGER <i>/</i></span><span>325+ REVIEWS <i>/</i></span><span>BECOME BETTER <i>/</i></span><span>KATHUA, J&K <i>/</i></span>
+</div></div>
+<div class="container stats">
+<div class="stat"><div class="icon">★</div><strong>5.0 ★ Rating</strong><small>Google Rating</small></div>
+<div class="stat"><div class="icon">◆</div><strong>325+ Reviews</strong><small>From Real Members</small></div>
+<div class="stat"><div class="icon">◆</div><strong>Professional Fitness Environment</strong><small>Modern Equipment</small></div>
+<div class="stat"><div class="icon">⌖</div><strong>Kathua, J&K</strong><small>Proudly Local</small></div>
+</div></section>
+
+<section id="about" class="section"><div class="container grid2">
+<div class="about-img"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200&auto=format&fit=crop" alt="Modern gym interior"></div>
+<div><div class="eyebrow">About Us</div><h2>More Than A Gym.<br>A Stronger You.</h2>
+<p class="copy">We built this space around one idea: real progress comes from showing up, training with purpose, and having a place that pushes you to be consistent. Whether you're taking your first step into fitness or chasing your next personal best, our focus is on helping you build strength, confidence, and habits that last well beyond the gym floor.</p>
+<a class="btn" href="#programs">Start Your Journey</a></div>
+</div></section>
+
+<section id="programs" class="section" style="background:var(--surface)"><div class="container"><div class="eyebrow">Programs</div><h2>Train With Purpose</h2>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop"><div class="card-body"><h3>Strength Training</h3><p>Build raw power with progressive resistance work built around the big compound lifts.</p><a class="more" href="#contact">Learn More ↗</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop"><div class="card-body"><h3>Muscle Building</h3><p>Structured hypertrophy programming designed to add size, shape, and definition.</p><a class="more" href="#contact">Learn More ↗</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop"><div class="card-body"><h3>Fat Loss</h3><p>High-output conditioning and coaching to help you burn fat and keep it off.</p><a class="more" href="#contact">Learn More ↗</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517964603305-4e5a4b3a4f4d?q=80&w=1200&auto=format&fit=crop"><div class="card-body"><h3>Functional Fitness</h3><p>Full-body movement patterns that build strength you can actually use every day.</p><a class="more" href="#contact">Learn More ↗</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop"><div class="card-body"><h3>Personal Training</h3><p>One-on-one coaching with a plan built around your goals, schedule, and starting point.</p><a class="more" href="#contact">Learn More ↗</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?q=80&w=1200&auto=format&fit=crop"><div class="card-body"><h3>General Fitness</h3><p>A well-rounded training base for anyone building the habit of consistent movement.</p><a class="more" href="#contact">Learn More ↗</a></div></div>
+</div></div></section>
+
+<section id="why-us" class="section"><div class="container"><div class="eyebrow">Why Us</div><h2>Why Train With Us?</h2>
+<div class="feature-grid">
+<div class="feature"><div class="icon">◎</div><h3>Goal-Focused Training</h3><p>Every session is built around where you're starting and where you want to go.</p></div>
+<div class="feature"><div class="icon">▣</div><h3>Modern Workout Environment</h3><p>A clean, well-equipped space designed for focused, uninterrupted training.</p></div>
+<div class="feature"><div class="icon">◉</div><h3>Supportive Fitness Community</h3><p>Train alongside people who show up for each other, not just themselves.</p></div>
+<div class="feature"><div class="icon">↻</div><h3>Consistency & Discipline</h3><p>We build routines that hold up outside the gym, not just inside it.</p></div>
+<div class="feature"><div class="icon">✦</div><h3>Beginner Friendly</h3><p>New to training? You'll get a clear, judgment-free starting point.</p></div>
+<div class="feature"><div class="icon">↗</div><h3>Results-Oriented Approach</h3><p>Training with a purpose — every plan is built to move you forward.</p></div>
+</div></div></section>
+
+<section id="gallery" class="section" style="background:var(--surface)"><div class="container"><div class="eyebrow">Gallery</div><h2>Inside The Gym</h2>
+<div class="gallery">
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop" alt="Weight training"><div class="label">Weight Training</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop" alt="Cardio"><div class="label">Cardio</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1584863231364-2edc166de576?q=80&w=1200&auto=format&fit=crop" alt="Strength"><div class="label">Strength</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200&auto=format&fit=crop" alt="Gym interior"><div class="label">Gym Interior</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop" alt="Strength training"><div class="label">Strength</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" alt="Fitness lifestyle"><div class="label">Fitness Lifestyle</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1200&auto=format&fit=crop" alt="Workout preparation"><div class="label">Fitness Lifestyle</div></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?q=80&w=1200&auto=format&fit=crop" alt="Dumbbell rack"><div class="label">Gym Interior</div></div>
+</div></div></section>
+
+<section id="reviews" class="section"><div class="container"><div class="eyebrow">Reviews</div><h2>What Members Say</h2><div style="margin-top:14px"><span class="stars">★★★★★</span> <strong style="font:26px Impact,Arial Narrow,sans-serif">5.0</strong> <span class="muted">325 Reviews on Google</span></div>
+<div class="reviews">
+<div class="review"><div class="stars">★★★★★</div><p>[Add a real, verified review here before publishing.]</p><strong>Member Review — Add Name</strong></div>
+<div class="review"><div class="stars">★★★★★</div><p>[Add a real, verified review here before publishing.]</p><strong>Member Review — Add Name</strong></div>
+<div class="review"><div class="stars">★★★★★</div><p>[Add a real, verified review here before publishing.]</p><strong>Member Review — Add Name</strong></div>
+</div></div></section>
+
+<section class="section cta"><img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?q=80&w=1920&auto=format&fit=crop" alt=""><div class="container"><h2>Ready To Level Up?</h2><p>Your fitness journey starts with one decision.</p><div class="actions" style="justify-content:center"><a class="btn" href="tel:+917780842479">☎ Call Now</a><a class="btn alt" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Near%20Fit%20India%20Nutrition%2C%20Kathua%2C%20Kharote%2C%20Jammu%20and%20Kashmir%20184104%2C%20India">⌖ Get Directions</a></div></div></section>
+
+<section id="location" class="section"><div class="container grid2"><div><div class="eyebrow">Location</div><h2>Find Us</h2><p class="copy">📍 Near Fit India Nutrition<br>Kathua, Kharote<br>Jammu and Kashmir 184104, India</p><a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Near%20Fit%20India%20Nutrition%2C%20Kathua%2C%20Kharote%2C%20Jammu%20and%20Kashmir%20184104%2C%20India">⌖ Open in Google Maps</a></div>
+<a class="location-card" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Near%20Fit%20India%20Nutrition%2C%20Kathua%2C%20Kharote%2C%20Jammu%20and%20Kashmir%20184104%2C%20India"><div class="pin">⌖</div><h3 style="font-size:23px;margin:10px 0">Kathua, Jammu & Kashmir</h3><span class="muted">Tap to open in Google Maps</span></a></div></section>
+
+<section id="contact" class="section" style="background:var(--surface);text-align:center"><div class="container"><div class="eyebrow">Contact</div><h2>Let's Get You Started</h2><div class="contact-box">
+<a class="contact-card" href="tel:+917780842479"><small>Phone</small><b>+91 77808 42479</b></a>
+<a class="contact-card" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Near%20Fit%20India%20Nutrition%2C%20Kathua%2C%20Kharote%2C%20Jammu%20and%20Kashmir%20184104%2C%20India"><small>Location</small><b>Near Fit India Nutrition, Kathua, Kharote</b></a>
+</div><div class="actions" style="justify-content:center"><a class="btn" href="tel:+917780842479">☎ Call Now</a><a class="btn alt" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Near%20Fit%20India%20Nutrition%2C%20Kathua%2C%20Kharote%2C%20Jammu%20and%20Kashmir%20184104%2C%20India">⌖ Get Directions</a></div></div></section>
+
+<footer><div class="container footer-grid"><div><a class="brand" href="#home">Forge Athletic<span>.</span></a><p class="footer-copy">A premium fitness gym in Kathua, Jammu & Kashmir, built for people serious about getting stronger.</p></div>
+<div><div class="footer-title">Quick Links</div><div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#reviews">Reviews</a></div></div>
+<div><div class="footer-title">Contact</div><div class="footer-links"><a href="tel:+917780842479">+91 77808 42479</a><span>Near Fit India Nutrition, Kathua, Kharote</span></div></div>
+<div><div class="footer-title">Follow</div><div class="footer-links"><span>Instagram</span><span>Facebook</span><span>YouTube</span></div></div>
+</div></footer>
+
+<div class="mobile-bar"><a class="call" href="tel:+917780842479">☎ Call Now</a><a class="dir" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Near%20Fit%20India%20Nutrition%2C%20Kathua%2C%20Kharote%2C%20Jammu%20and%20Kashmir%20184104%2C%20India">⌖ Directions</a></div>
+
+<div class="lightbox" id="lightbox"><button class="close" id="close">×</button><button class="prev" id="prev">‹</button><img id="lightboxImg" alt=""><button class="next" id="next">›</button></div>
+<script>
+const header=document.getElementById('header'),menu=document.getElementById('menu'),mobile=document.getElementById('mobileMenu');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>24),{passive:true});
+menu.onclick=()=>mobile.classList.toggle('open');
+mobile.querySelectorAll('a').forEach(a=>a.onclick=()=>mobile.classList.remove('open'));
+
+const items=[...document.querySelectorAll('.gallery-item img')],lb=document.getElementById('lightbox'),lbImg=document.getElementById('lightboxImg');
+let idx=0;
+function show(i){idx=(i+items.length)%items.length;lbImg.src=items[idx].src;lbImg.alt=items[idx].alt;lb.classList.add('open')}
+items.forEach((im,i)=>im.parentElement.onclick=()=>show(i));
+document.getElementById('close').onclick=()=>lb.classList.remove('open');
+document.getElementById('prev').onclick=()=>show(idx-1);document.getElementById('next').onclick=()=>show(idx+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+</script>
+</body>
+</html>
